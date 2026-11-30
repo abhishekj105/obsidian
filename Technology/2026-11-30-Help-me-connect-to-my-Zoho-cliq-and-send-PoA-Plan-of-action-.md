@@ -39,3 +39,13 @@ The scripts skip Sundays.
 3. **Test, then go live.** Both scripts start in test mode, so every message comes only to you, labelled with where it would have gone. Set a time a couple of minutes ahead, check what arrives, then put the times back and set `TEST_MODE = false` in both.
 
 The messages are sent from your account, so you need to be a member of each group.
+
+**USER:** Yes, guide me
+
+**ASSISTANT:** I've opened Zoho Cliq in the browser pane beside this chat. It's showing the Zoho sign-in page at **accounts.zoho.com**. Please sign in there yourself; I can't enter your password for you.
+
+Once you're in, I'll take it from there:
+1. Look up Kajol's Cliq email and the IDs for the Accounts Internal, Foxscan Marketing and AI Engine groups.
+2. Create the 9:00 AM and 6:30 PM schedulers with that code, in test mode so they message only you.
+3. Run a test so you can see the messages arrive in your own chat.
+4. Ask for your OK before switching to live, when your team starts getting the messages.
