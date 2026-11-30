@@ -1,7 +1,7 @@
 ---
 title: "Help me connect to my Zoho cliq and send PoA (Plan of action for the day) messag"
 date: 2026-11-30
-time: 18:53
+time: 19:04
 category: Technology
 source: Claude AI
 ---
@@ -160,3 +160,36 @@ Once the test is confirmed, I'll create the **Evening EOD** scheduler for 6:30 P
 3. Click **Save & Execute**.
 
 Four test messages should then appear in **#poa-test**, one for each place the reminder will go. I'll check the channel, then set up the evening scheduler the same way.
+
+**USER:** unable to find bots and tools
+
+**ASSISTANT:** The Schedulers page is open in the browser pane now. I'll open the code editor too, so you only need to paste:
+
+**ASSISTANT:** This time the editor loaded properly, the same state as when my first save worked. Trying the save myself again:
+
+**ASSISTANT:** It worked: all 4 test posts returned `success`, and the tab title changed to "You @#poa-test says", so they landed. Now creating the evening scheduler:
+
+**ASSISTANT:** Minutes need committing with the arrows (same as before):
+
+**ASSISTANT:** The summary says "Repeats every day at 06:30 PM". Saving and opening the editor:
+
+**ASSISTANT:** Both schedulers posted successfully. Opening #poa-test so you can see the 8 test messages:
+
+**ASSISTANT:** All 8 test messages are in #poa-test: 4 PoA and 4 EOD, sent as you, formatted correctly. I'll update the setup notes to match what was actually built:
+
+**ASSISTANT:** Both reminders are set up and tested in Cliq. I did the rest from the browser pane myself, so you didn't need to find the menu.
+
+**What's in Cliq now**
+
+| Scheduler | Runs (IST) | Test result |
+|---|---|---|
+| Morning PoA | Every day at 9:00 AM, skips Sundays | 4 of 4 posts succeeded |
+| Evening EOD | Every day at 6:30 PM, skips Sundays | 4 of 4 posts succeeded |
+
+All 8 test messages are in your private **#poa-test** channel, which is open in the pane. They're sent from your name and the formatting looks right, for example "Good morning Kajol! … Please share your **Plan of Action (PoA)** for today: 1. Top priorities…".
+
+**Still in test mode:** Kajol, Komal, Sahil, Abhishek Teli and Nilove haven't received anything yet. If you leave it like this, tomorrow's 9:00 AM and 6:30 PM runs will also go only to #poa-test.
+
+When you say go live, I'll turn test mode off in both schedulers with a plain Save, so nothing goes out right away. The first real message would be tomorrow (Tuesday) at 9:00 AM.
+
+Notes for later are in [SETUP.md](zoho-cliq-poa/SETUP.md): the direct link to the Schedulers page (it's under **Integrations**, not "Bots & Tools"), how to pause for a holiday, and how to change the wording. You can delete #poa-test once you're happy, or keep it for testing future changes.
