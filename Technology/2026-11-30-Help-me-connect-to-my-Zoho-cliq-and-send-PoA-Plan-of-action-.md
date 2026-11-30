@@ -1,7 +1,7 @@
 ---
 title: "Help me connect to my Zoho cliq and send PoA (Plan of action for the day) messag"
 date: 2026-11-30
-time: 19:47
+time: 19:48
 category: Technology
 source: Claude AI
 ---
@@ -447,3 +447,9 @@ The 8 PM log only runs while the Claude app is open. If the app is closed then, 
 None of these affect anything that's running. The token is the only sensitive one, because it can post in Cliq as you. Deleting them is safe.
 
 Everything is written up in [SETUP.md](zoho-cliq-poa/SETUP.md).
+
+**USER:** Keep them
+
+**ASSISTANT:** I'll leave them as they are. The token, the bot, the database and the sync files stay in place, unused, and none of them affect the reminders or the 8 PM log. They're listed in [SETUP.md](zoho-cliq-poa/SETUP.md) if you want to remove them later.
+
+The PoA and EOD reminders keep going out at 9:00 AM and 6:30 PM. The first log into Notes is tonight at 8:00 PM.
