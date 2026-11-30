@@ -1,7 +1,7 @@
 ---
 title: "Help me connect to my Zoho cliq and send PoA (Plan of action for the day) messag"
 date: 2026-11-30
-time: 19:21
+time: 19:25
 category: Technology
 source: Claude AI
 ---
@@ -309,3 +309,9 @@ Please click **Continue** in the pane and finish Zoho's check, with your passwor
 1. Create the token and save it straight to a protected file on your Mac (`~/.foxscan/cliq_webhook_token`), without showing it in our chat.
 2. Run the first sync of the task lists from Notes into Cliq, and check that Kajol's and Sahil's tasks arrive.
 3. Update the 9 AM scheduler, send a test to #poa-test, and switch on the 8:30/8:50 sync.
+
+**USER:** Verified
+
+**ASSISTANT:** Thanks, verification went through. One small thing is still blocking me: the Zoho window that opened for verification is still open as a tab in the browser pane, now showing Cliq's home screen. While a window opened by a site like that is open, the browser won't let me load any page, as a safety measure.
+
+Please close that extra tab in the browser pane. Once it's closed, I'll go straight back to Webhook Tokens and create the token.
