@@ -1,7 +1,7 @@
 ---
 title: "Help me connect to my Zoho cliq and send PoA (Plan of action for the day) messag"
 date: 2026-11-30
-time: 19:25
+time: 19:26
 category: Technology
 source: Claude AI
 ---
@@ -323,3 +323,21 @@ Please close that extra tab in the browser pane. Once it's closed, I'll go strai
 The browser pane is hidden at the moment, so please open it and sign in again. After you sign in, it will go straight to the Webhook Tokens page. Zoho may ask for the identity check again; if it does, click **Continue** and finish it in the same window.
 
 Then I'll create the token and save it to your Mac, and finish the morning setup.
+
+**USER:** Signed in
+
+**ASSISTANT:** Generating the token (user asked me to):
+
+**ASSISTANT:** Token created. It's masked on screen; clicking it should copy it. Then I'll save it from the clipboard straight to a file without displaying it:
+
+**ASSISTANT:** Copying from the browser pane isn't allowed, so the file got old clipboard contents. Deleting it:
+
+**ASSISTANT:** The token is created ("Token 1" in Cliq), but I couldn't save it to your Mac yet. When I clicked its copy button, the browser pane refused to copy it, because only your own clicks can put something on the clipboard. My save step then grabbed whatever was already on the clipboard instead. I've deleted that file, so nothing wrong is stored.
+
+**What I need:** in the browser pane, hover over Token 1's value (it shows as `1001***…`) and click the **copy** icon next to it.
+
+**Then I'll:**
+1. Save it straight from the clipboard into the protected file, without showing it here, and clear the clipboard.
+2. Run the first sync from Notes into Cliq, and check that Kajol's and Sahil's tasks arrive.
+3. Update the 9 AM scheduler and send a test to #poa-test.
+4. Switch on the 8:30 and 8:50 AM sync.
