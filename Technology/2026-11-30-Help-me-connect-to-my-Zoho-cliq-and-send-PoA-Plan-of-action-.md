@@ -1,7 +1,7 @@
 ---
 title: "Help me connect to my Zoho cliq and send PoA (Plan of action for the day) messag"
 date: 2026-11-30
-time: 19:19
+time: 19:21
 category: Technology
 source: Claude AI
 ---
@@ -298,3 +298,14 @@ mkdir -p ~/.foxscan && pbpaste > ~/.foxscan/cliq_webhook_token && chmod 600 ~/.f
 ```
 
 After that, I'll run the first sync and check the tasks reach Cliq. Then I'll paste the new morning code into Cliq, send a test to #poa-test, and switch on the 8:30/8:50 schedule. Until then, tomorrow's 9 AM PoA goes out as it does now, without task lists.
+
+**USER:** You do it
+
+**ASSISTANT:** I'll create the token. The identity check is Zoho's own popup, so you may need to click through it:
+
+**ASSISTANT:** I got as far as Zoho's identity check and need you for one click. The **Webhook Tokens** page is open in the browser pane, behind a "Verify that it's you" screen. Clicking **Continue** opens a Zoho sign-in popup, and the browser pane only allows that popup from your own click, not mine.
+
+Please click **Continue** in the pane and finish Zoho's check, with your password or two-factor code if it asks. Then I'll take it from there:
+1. Create the token and save it straight to a protected file on your Mac (`~/.foxscan/cliq_webhook_token`), without showing it in our chat.
+2. Run the first sync of the task lists from Notes into Cliq, and check that Kajol's and Sahil's tasks arrive.
+3. Update the 9 AM scheduler, send a test to #poa-test, and switch on the 8:30/8:50 sync.
