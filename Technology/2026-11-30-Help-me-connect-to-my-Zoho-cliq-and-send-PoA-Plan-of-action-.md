@@ -1,7 +1,7 @@
 ---
 title: "Help me connect to my Zoho cliq and send PoA (Plan of action for the day) messag"
 date: 2026-11-30
-time: 19:14
+time: 19:19
 category: Technology
 source: Claude AI
 ---
@@ -244,3 +244,57 @@ The regular schedule hasn't changed: PoA tomorrow at 9:00 AM, then EOD at 6:30 P
 **About the notes app:** I haven't started on this yet, because I need two answers first:
 - **Which app:** the Notes section inside Cliq, Apple Notes on your Mac, or Zoho Notebook?
 - **What goes in each employee's note:** for example their daily PoA and EOD replies, and whether to flag days they didn't send one.
+
+**USER:** Apple Notes
+
+**ASSISTANT:** Setting up Apple Notes with one note per employee. Each day I'll log that person's PoA and EOD replies from Cliq, and flag any day one is missing.
+
+**ASSISTANT:** The folder doesn't exist yet. Creating it:
+
+**ASSISTANT:** You already have an **Employee** folder, which is what you meant by "under employee". I'll use it and remove the empty folder I just created. Checking what's in Employee first:
+
+**ASSISTANT:** There are already notes for Kajol, Sahil and Abhishek. I'll read them so I add to them without overwriting anything:
+
+**ASSISTANT:** These notes are task lists you keep for each person, not logs. So "connect" could mean something different from what I assumed. Checking before I change anything:
+
+**ASSISTANT:** Notes created. Next, the Cliq database that will hold each person's task list:
+
+**ASSISTANT:** Database created. Adding a "person" text field and a "tasks" large-text field:
+
+**ASSISTANT:** Database saved. Now the Mac-side script that reads each person's task list from Notes. Testing it locally first:
+
+**ASSISTANT:** The modification was only my earlier `TEST_MODE = false` change. Writing the new morning script, and opening Webhook Tokens through the menu:
+
+**ASSISTANT:** Zoho wants you to confirm your identity before showing tokens, so that step is yours. Meanwhile, saving the new morning script:
+
+**ASSISTANT:** Next, the schedule that runs the sync at 8:30 and 8:50 AM, Monday to Saturday. I'm writing it now and will switch it on once the token works:
+
+**ASSISTANT:** Now the evening part, a Claude scheduled task that logs replies into each note. Checking the Mac's time zone so 8 PM means 8 PM IST:
+
+**ASSISTANT:** Most of the Apple Notes setup is done. The evening part starts tonight, but the 9 AM task lists need one thing from you first.
+
+**Your Notes "Employee" folder**
+- I'm using your existing notes for **Kajol Pandey** and **Sahil Kshirsagar**.
+- I created empty notes for **Komal Shirke**, **Abhishek Teli** and **Nilove**, ready for you to add their tasks.
+- I didn't touch your "Abhishek" note, since you said it's someone else.
+
+**Evening: replies go into Notes (ready)**
+- A Claude scheduled task runs at **8:00 PM, Monday to Saturday**. The first run is tonight, in about 45 minutes.
+- It reads each person's PoA and EOD replies in Cliq and adds them under a **"Daily log"** heading in their note, newest day first. If someone didn't reply, it writes "⚠️ Not submitted".
+- It never changes your task list above that heading, and it only reads Cliq, never posts.
+- Two limits:
+  - It only runs while the Claude app is open. If the app is closed at 8 PM, it runs the next time you open it.
+  - It's saved in Auto mode, so it runs without asking first. You can change that by editing the task in the app.
+
+**Morning: your task lists go into the 9 AM PoA (needs your token)**
+- I created a Cliq database called **poatasks**. The 9 AM message will add a section like "Open tasks on your list: 1. Investor pitch 2. WiseTribes digital assets…" for each person.
+- A script on your Mac copies the lists from Notes into that database at 8:30 and 8:50 AM. A test run read Notes correctly: Kajol has 4 tasks, Sahil has 2, and the new notes are empty.
+- To write to Cliq, the script needs a **webhook token**, which is a key on your account. Zoho asked to confirm your identity when I opened that page, so this step is yours:
+  1. In Cliq, go to **Integrations → Webhook Tokens**, verify yourself, and generate a token. Copy it.
+  2. Run this to save it on your Mac without it appearing in our chat:
+
+```bash
+mkdir -p ~/.foxscan && pbpaste > ~/.foxscan/cliq_webhook_token && chmod 600 ~/.foxscan/cliq_webhook_token
+```
+
+After that, I'll run the first sync and check the tasks reach Cliq. Then I'll paste the new morning code into Cliq, send a test to #poa-test, and switch on the 8:30/8:50 schedule. Until then, tomorrow's 9 AM PoA goes out as it does now, without task lists.
