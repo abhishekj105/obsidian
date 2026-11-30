@@ -1,7 +1,7 @@
 ---
 title: "Help me connect to my Zoho cliq and send PoA (Plan of action for the day) messag"
 date: 2026-11-30
-time: 19:04
+time: 19:06
 category: Technology
 source: Claude AI
 ---
@@ -193,3 +193,31 @@ All 8 test messages are in your private **#poa-test** channel, which is open in 
 When you say go live, I'll turn test mode off in both schedulers with a plain Save, so nothing goes out right away. The first real message would be tomorrow (Tuesday) at 9:00 AM.
 
 Notes for later are in [SETUP.md](zoho-cliq-poa/SETUP.md): the direct link to the Schedulers page (it's under **Integrations**, not "Bots & Tools"), how to pause for a holiday, and how to change the wording. You can delete #poa-test once you're happy, or keep it for testing future changes.
+
+**USER:** Yes, go live
+
+**ASSISTANT:** Starting with Morning PoA:
+
+**ASSISTANT:** Saving only (no run):
+
+**ASSISTANT:** No confirmation message showed up, so I'll check the save actually stuck by reopening the code from the list:
+
+**ASSISTANT:** Morning PoA is confirmed live. Now Evening EOD:
+
+**ASSISTANT:** Both are live. Syncing the local copies so they match what's in Cliq:
+
+**ASSISTANT:** Both reminders are now live in Zoho Cliq. Reopening each one showed test mode is off in the saved code. I saved without running them, so nothing has gone to your team yet. I haven't watched a real send yet: the first one is tomorrow (Tuesday) at 9:00 AM.
+
+| When (IST, Mon–Sat) | Message | Goes to |
+|---|---|---|
+| 9:00 AM | Asks for today's Plan of Action (PoA) | Kajol (direct message), Accounts Internal (Komal), Foxscan Marketing (Sahil), FoxScan AI Engine & Hardware (Abhishek Teli and Nilove) |
+| 6:30 PM | Asks for the end-of-day (EOD) report | Same as above |
+
+The messages are sent from your account, and Sundays are skipped.
+
+**Day-to-day:**
+- **Check it worked:** tomorrow morning, look in Kajol's chat or one of the groups. Each scheduler's detail panel also shows "Most recent execution".
+- **Pause for a holiday:** go to Cliq → **Integrations → Schedulers**, click the scheduler, and turn off the **Enabled** switch. Turn it back on the next day.
+- **Change the wording or people:** edit the code in the same place, or ask me. To test a change first, set `TEST_MODE = true` and it posts only to your private **#poa-test** channel.
+
+The local copies and notes are in [zoho-cliq-poa/](zoho-cliq-poa/), including [SETUP.md](zoho-cliq-poa/SETUP.md) with a direct link to the Schedulers page.
