@@ -315,3 +315,11 @@ Please click **Continue** in the pane and finish Zoho's check, with your passwor
 **ASSISTANT:** Thanks, verification went through. One small thing is still blocking me: the Zoho window that opened for verification is still open as a tab in the browser pane, now showing Cliq's home screen. While a window opened by a site like that is open, the browser won't let me load any page, as a safety measure.
 
 Please close that extra tab in the browser pane. Once it's closed, I'll go straight back to Webhook Tokens and create the token.
+
+**USER:** Closed it
+
+**ASSISTANT:** Closing that tab signed Cliq out of the browser pane. It's now showing the Zoho sign-in page at **accounts.zoho.in**, and I can't sign in for you.
+
+The browser pane is hidden at the moment, so please open it and sign in again. After you sign in, it will go straight to the Webhook Tokens page. Zoho may ask for the identity check again; if it does, click **Continue** and finish it in the same window.
+
+Then I'll create the token and save it to your Mac, and finish the morning setup.
