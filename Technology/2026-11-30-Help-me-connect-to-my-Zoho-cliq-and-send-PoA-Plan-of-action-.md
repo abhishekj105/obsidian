@@ -1,7 +1,7 @@
 ---
 title: "Help me connect to my Zoho cliq and send PoA (Plan of action for the day) messag"
 date: 2026-11-30
-time: 19:26
+time: 19:27
 category: Technology
 source: Claude AI
 ---
@@ -341,3 +341,17 @@ Then I'll create the token and save it to your Mac, and finish the morning setup
 2. Run the first sync from Notes into Cliq, and check that Kajol's and Sahil's tasks arrive.
 3. Update the 9 AM scheduler and send a test to #poa-test.
 4. Switch on the 8:30 and 8:50 AM sync.
+
+**USER:** Copied
+
+**ASSISTANT:** The browser pane blocks copying to the clipboard, so both clicks failed. The clean fix is to copy the token from your normal browser or the Cliq app:
+
+**ASSISTANT:** Your click didn't copy it either: the clipboard came back empty. The browser pane blocks every website from writing to your clipboard, so Cliq's copy button can't work there.
+
+The token is already created, so you only need to copy it somewhere else:
+
+1. Open this in Chrome or Safari, or open the Cliq desktop app: https://cliq.zoho.in/company/60025606417/integrations/webhook-tokens
+   Zoho may ask you to verify again.
+2. Hover **Token 1** and click its copy icon.
+
+As soon as you tell me, I'll save it from the clipboard to the protected file and clear the clipboard. It won't be shown in our chat. Then I'll run the first sync and test the 9 AM message.
