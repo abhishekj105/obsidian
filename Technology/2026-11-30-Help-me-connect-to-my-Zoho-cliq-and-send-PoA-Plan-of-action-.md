@@ -1,7 +1,7 @@
 ---
 title: "Help me connect to my Zoho cliq and send PoA (Plan of action for the day) messag"
 date: 2026-11-30
-time: 18:35
+time: 18:53
 category: Technology
 source: Claude AI
 ---
@@ -94,3 +94,69 @@ Once you're in, I'll take it from there:
 Test mode sends all four messages to you only, each starting with "[TEST → chat: …]". Nothing went to Kajol or the groups. Cliq's debug log for the run was empty, and I can't see whether a message sent to yourself shows up in Cliq. If nothing arrived, I'll send the test to a different place instead.
 
 Once the test is confirmed, I'll create the **Evening EOD** scheduler for 6:30 PM the same way. I'll ask for your OK before turning off test mode.
+
+**USER:** Nothing arrived
+
+**ASSISTANT:** Nothing arrived, so I'll make the script log Cliq's response to see why:
+
+**ASSISTANT:** A **Personal** channel is visible only to the people you add, and I'll add nobody:
+
+**ASSISTANT:** The channel is created (chat ID `CT_1291650604765309439_60025606417`). Next I'm pointing test mode at it, first in the local scripts:
+
+**ASSISTANT:** Back to the Morning PoA scheduler to paste the updated code and run it:
+
+**ASSISTANT:** The editor is open. Pasting the updated code, then save & run:
+
+**ASSISTANT:** Still running. Waiting a few seconds:
+
+**ASSISTANT:** Checking the #poa-test channel directly:
+
+**ASSISTANT:** Nothing posted. Going back to read the run's debug log:
+
+**ASSISTANT:** The update didn't save, so the scheduler still has the old code. Retrying: save first, check it stuck, then run.
+
+**ASSISTANT:** The editor had reformatted the code, so the small edits missed. Pasting the full file again:
+
+**ASSISTANT:** The save spinner is hanging. Checking the network request:
+
+**ASSISTANT:** No save request was sent, so something on the page may be blocking it. Looking for a dialog:
+
+**ASSISTANT:** The spinner is stuck. Reloading to see what Cliq actually stored:
+
+**ASSISTANT:** Cliq kept the old version, so my save didn't go through. Retrying with the other Save control:
+
+**ASSISTANT:** Still spinning. Waiting and checking for a save request:
+
+**ASSISTANT:** No errors. The "Syntax Builder" switch is on now, and it was off when the first save worked. Turning it off and trying again:
+
+**ASSISTANT:** The spinner shows up even on a fresh load, so it isn't the save. My guess is the editor ignores changes set by script. I'll make the two edits with real keystrokes instead:
+
+**ASSISTANT:** Still trying to get the edited code saved; the save button isn't responding. Clicking it directly by position:
+
+**ASSISTANT:** Nothing happens on click; the editor seems stuck behind that spinner. Turning "Syntax Builder" off to see if that frees it:
+
+**ASSISTANT:** The page isn't reacting to any clicks, possibly because of the screen size I set. Resetting it:
+
+**ASSISTANT:** Syntax Builder is off now. Clicking Save & Execute again:
+
+**ASSISTANT:** A Taz chat popup is covering the editor, and the editor shows a loading spinner. Closing the popup:
+
+**ASSISTANT:** Navigating this narrow pane is slow and unreliable, so you'll be quicker doing the paste yourself. I'm putting the updated Morning PoA code on your clipboard:
+
+**ASSISTANT:** The morning scheduler is set up but can't deliver yet. It still has the old code, because the Cliq code editor in the browser pane wouldn't save my edits.
+
+**Why nothing arrived:** Cliq returned *"You cannot send messages to yourself."* A scheduler isn't allowed to message its own owner, so test mode had nowhere to post.
+
+**What I've done:**
+- Created a private channel **#poa-test** with only you in it.
+- Updated both scripts so test messages go to #poa-test.
+- Copied the updated morning code to your clipboard.
+
+**Where it stands:** "Morning PoA" is enabled for 9:00 AM IST and the next run is in about 14 hours. With the old code, that run would only try to message you and fail. It won't reach your team either way.
+
+**Please do this in the browser pane (about 30 seconds):**
+1. Go to **Bots & Tools → Schedulers**, hover over **Morning PoA**, and click **Edit Code**.
+2. Click in the code area, press **Cmd+A**, then **Cmd+V**.
+3. Click **Save & Execute**.
+
+Four test messages should then appear in **#poa-test**, one for each place the reminder will go. I'll check the channel, then set up the evening scheduler the same way.
